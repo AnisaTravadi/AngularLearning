@@ -1,0 +1,151 @@
+<div class="container py-5">
+  <div class="row">
+    <div class="col-12 text-center mb-5">
+      <h1 class="display-4 fw-bold text-primary border-bottom pb-3">Angular Developer Documentation</h1>
+      <p class="text-muted">My Personal Learning Notes & Technical Guide</p>
+    </div>
+
+    <div class="col-12 mb-4">
+      <div class="card shadow-sm border-0 bg-light">
+        <div class="card-body p-4">
+          <h3 class="text-primary mb-3"><i class="bi bi-download me-2"></i>Installation & Setup</h3>
+          <ul class="list-unstyled ps-3">
+            <li>- Download Node.Js<br><code class="ms-3">npm -v</code></li>
+            <li class="mt-2">- Install Anguler CLI<br><code class="ms-3">npm install -g &#64;angular/cli</code></li>
+            <li class="mt-2">- Powershell to create Application<br><code class="ms-3 text-danger">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser</code></li>
+            <li class="mt-2">- New Project<br><code class="ms-3">ng new my-first-app</code></li>
+            <li class="mt-2">- Install Boostrap<br><code class="ms-3">npm install bootstrap bootstrap-icons</code></li>
+            <li class="mt-3">- Update angular.json
+              <pre class="bg-dark text-info p-3 mt-2 rounded">
+"styles": [
+  "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "node_modules/bootstrap-icons/font/bootstrap-icons.css",
+  "src/styles.css"
+],</pre>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 mb-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-header bg-success text-white py-3">
+          <h4 class="mb-0">Angular Execution Flow</h4>
+        </div>
+        <div class="card-body bg-white p-4">
+          <div class="mb-4">
+            <h5 class="fw-bold">Step 1: The Entry Point (index.html)</h5>
+            <p class="ps-3 text-secondary">When you visit http://localhost:4200, the browser first loads index.html. This is the only "real" HTML file in your whole app. Inside the &lt;body&gt;, you will see a tag like &lt;app-root&gt;Loading...&lt;/app-root&gt;. At this moment, the browser doesn't know what &lt;app-root&gt; is, so it just waits.</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">Step 2: The Starter Motor (main.ts)</h5>
+            <p class="ps-3 text-secondary">The Angular CLI automatically injects JavaScript files into your index.html. The most important one is main.ts. Think of main.ts as the "Ignition Key" of a car. It tells the browser: "Hey, start the Angular engine and load the first component!" In Angular v21, it uses a function called bootstrapApplication(AppComponent, ...).</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">Step 3: The Configuration (app.config.ts)</h5>
+            <p class="ps-3 text-secondary">Before the app fully loads, it checks app.config.ts. This file contains the "Rules" for the app. For example: "Use these Routes for navigation" or "Use these Animation modules."</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">Step 4: The Component Creation (app.component.ts)</h5>
+            <p class="ps-3 text-secondary">Now, Angular looks for the Component that matches the &lt;app-root&gt; tag. It finds app.component.ts (The Logic). It takes the code from app.component.html (The Template). It takes the styles from app.component.css (The Look).</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">Step 5: The Final Swap</h5>
+            <p class="ps-3 text-secondary">Finally, Angular removes the text inside &lt;app-root&gt; and injects your actual component code there. This is why the page never "refreshes" when you move between links; Angular is just swapping the HTML inside that &lt;app-root&gt; tag.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow-sm border-0 border-start border-4 border-warning">
+        <div class="card-body">
+          <h4 class="text-warning fw-bold mb-3">Component</h4>
+          <p>Component is the fundamental building block of an Angular application. A Component is a TypeScript class decorated with the &#64;Component decorator. It encapsulates the data (logic), the HTML template (view), and the CSS styles (appearance) for a specific part of the UI.</p>
+
+          <p class="fw-bold mt-3">&#64;Component decorator:</p>
+          <p><strong>Selector:</strong> This is a custom HTML tag (e.g., &lt;app-user-profile&gt;) that tells Angular where to render this component in the DOM.</p>
+          <p><strong>Template / TemplateUrl:</strong> This defines the HTML structure. It is the "View" layer.</p>
+          <p><strong>Styles / StyleUrls:</strong> This provides encapsulation for CSS, meaning the styles defined here won't leak out and affect other parts of the website.</p>
+
+          <div class="bg-light p-3 rounded mt-3">
+            <p class="fw-bold mb-1">Key Interview Terms to Remember:</p>
+            <p class="mb-0 small">Encapsulation | Reusability | Decoupling</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow-sm border-0 border-start border-4 border-info">
+        <div class="card-body">
+          <p class="bg-light p-2 rounded"><code>ng generate component my-button</code></p>
+          <p>Every component in Angular consists of four main parts. When you generate a new component, Angular creates these 4 files for you:</p>
+          <ul>
+            <li><strong>The Template (.html):</strong> This is the HTML part. It defines what the user sees (the UI).</li>
+            <li><strong>The Styles (.css):</strong> This defines how the component looks (colors, fonts, layout).</li>
+            <li><strong>The Class (.ts):</strong> This is the TypeScript file. This is the "brain" where you write the logic.</li>
+            <li><strong>The Spec (.spec.ts):</strong> This is used for testing your component to make sure it works correctly.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 mb-4">
+      <div class="card shadow-sm border-0 bg-light">
+        <div class="card-body p-4">
+          <h4 class="text-dark fw-bold border-bottom pb-2">Databinding</h4>
+          <p class="text-muted">Data Binding is the mechanism that allows communication between the Component Class (TypeScript) and the Component Template (HTML).</p>
+
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <h6 class="fw-bold">1. String Interpolation {{ '{{ }}' }}</h6>
+              <p class="small mb-1"><strong>Direction:</strong> One-way (From Source to View).</p>
+              <p class="small text-secondary">Definition: It is used to display dynamic text from the TypeScript class onto the HTML template. It can also execute simple expressions.</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <h6 class="fw-bold">2. Property Binding [property]</h6>
+              <p class="small mb-1"><strong>Direction:</strong> One-way (From Source to View).</p>
+              <p class="small text-secondary">Definition: It is used to set a specific property of an HTML element or a directive.</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <h6 class="fw-bold">3. Event Binding (event)</h6>
+              <p class="small mb-1"><strong>Direction:</strong> One-way (From View to Source).</p>
+              <p class="small text-secondary">Definition: It allows the application to respond to user actions (like clicks, keystrokes).</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <h6 class="fw-bold">4. Two-Way Data Binding [(ngModel)]</h6>
+              <p class="small mb-1"><strong>Direction:</strong> Bi-directional (Syncs Source and View).</p>
+              <p class="small text-secondary">Requirement: You must import FormsModule in your component's imports array.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 mb-4">
+      <div class="card shadow-sm border-0 border-top border-5 border-danger">
+        <div class="card-body p-4">
+          <h4 class="text-danger fw-bold mb-3">Directives</h4>
+          <p>Directives are classes that add new behavior to elements in the DOM (Document Object Model). Directives are Instrutions in the DOM.</p>
+          <p><strong>Two main types:</strong> Structural Directives (*ngIf, *ngFor) and Attribute Directives (ngStyle, ngClass).</p>
+
+          <div class="mt-4">
+            <h6 class="fw-bold text-danger">1. Structural Directive: *ngIf</h6>
+            <p class="small">Definition: It conditionally includes a template based on the truthiness of an expression. If the condition is false, Angular removes the element entirely from the DOM.</p>
+
+            <h6 class="fw-bold text-danger mt-3">2. Attribute Directive: ngStyle</h6>
+            <p class="small">Definition: It allows you to set CSS properties dynamically based on TypeScript variables.</p>
+
+            <h6 class="fw-bold text-danger mt-3">3. Attribute Directive: ngClass</h6>
+            <p class="small">Definition: It adds or removes CSS classes dynamically. This is more professional than ngStyle.</p>
+
+            <h6 class="fw-bold text-danger mt-3">4. Structural Directive: *ngFor</h6>
+            <p class="small">Definition: It repeats a template for each item in an iterable (like an Array).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

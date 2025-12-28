@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>{{loginTitle}}</h2>
+  <form>
+    <div class="form-group">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" class="form-control" [(ngModel)]="username" required>
+    </div>
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" class="form-control" [(ngModel)]="password" required>
+    </div>
+    <button type="submit" [disabled]="!username || !password" class="btn btn-primary" (click)="onLogin()">Login</button>
+  </form>
+</div>

@@ -1,0 +1,19 @@
+code {
+    color: #d63384; /* Professional pinkish code color */
+    background-color: #f8f9fa;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+pre {
+    font-size: 0.875em;
+    color: #212529;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Adds a slight lift effect */
+}
